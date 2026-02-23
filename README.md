@@ -1,5 +1,5 @@
 # my-first-repo
-testing MS365, sharepoint online, graph, and so on...
+testing MS365 sharepoint online, Purview, graph, and so on...
 
 # Hello, I'm Yohei. 👋
 
