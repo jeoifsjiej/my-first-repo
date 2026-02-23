@@ -5,6 +5,7 @@ testing MS365, sharepoint online, graph, and so on...
 
 This is my first GitHub repository.
 I'm learning Microsoft 365 development and exploring Graph API, Azure AD, and more.
+Learning Microsoft Graph and Microsoft 365 step by step.
 
 ## What I'm working on
 - Microsoft 365 Developer Program
